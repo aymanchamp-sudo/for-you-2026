@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Aarchisha ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hearts"></div>
+<canvas id="fx"></canvas>
+<audio id="bgm" loop src="music.mp3"></audio>
+<button id="music" aria-label="Toggle music">♪</button>
+
+<!-- 1. OPENING -->
+<section class="scene show" id="s-open">
+  <h1 class="script">Hey Aarchisha...</h1>
+  <p class="lead">I made something for you. So, before you go anywhere, can you give me a minute?</p>
+  <button class="btn pulse" id="openBtn">Open this little surprise ❤️</button>
+</section>
+
+<!-- 2. FEELINGS (text is typed from data-text, edit freely) -->
+<section class="scene" id="s-feel">
+  <div class="note">
+    <p id="typed" class="typed" data-text="I don't really know how to put everything into words, but there's something about you that makes my days a little better. Your smile, your presence, the little things you do... somehow, you've become someone really special to me."></p>
+  </div>
+  <button class="btn ghost hidden" id="moreBtn">There's a little more 💌</button>
+</section>
+
+<!-- 3. CARDS (edit the back text of each card) -->
+<section class="scene" id="s-cards">
+  <h2 class="script">Tap to open each one</h2>
+  <div class="grid">
+    <button class="card" style="--tilt:-2deg"><span class="face front">Something I Like About You</span><span class="face back">Your smile. It makes an ordinary day feel lighter, and I catch myself hoping to see it again.</span></button>
+    <button class="card" style="--tilt:1.5deg"><span class="face front">A Little Confession</span><span class="face back">I've rehearsed this more times than I'd like to admit. Every version ended with me grinning at my phone.</span></button>
+    <button class="card" style="--tilt:2deg"><span class="face front">Why You're Special</span><span class="face back">You make the small moments matter. Being around you feels easy, warm, and a little bit magical.</span></button>
+    <button class="card" style="--tilt:-1.5deg"><span class="face front">One Thing I Want</span><span class="face back">More of you. More laughs, more conversations, more ordinary days that turn into favourites.</span></button>
+  </div>
+  <p class="count"><span id="cnt">0</span> of 4 opened</p>
+  <button class="btn hidden" id="askBtn">One last thing... 💗</button>
+</section>
+
+<!-- 4. PROPOSAL -->
+<section class="scene" id="s-ask">
+  <svg class="bigheart" viewBox="0 0 32 29" aria-hidden="true"><path d="M23.6 0c-3.4 0-6.3 2.7-7.6 5.6C14.700 2.700 11.800 0 8.400 0 3.800 0 0 3.800 0 8.400c0 9.400 9.500 11.900 16 21.200 6.100-9.300 16-12.100 16-21.200C32 3.800 28.200 0 23.600 0z"/></svg>
+  <p class="lead">Aarchisha, there's something I've been wanting to ask you...</p>
+  <h2 class="huge script">Will you be mine? ❤️</h2>
+  <div class="btns">
+    <button class="btn yes" id="yesBtn">YES, ABSOLUTELY! ❤️</button>
+    <button class="btn no" id="noBtn">NO 🙈</button>
+  </div>
+  <p class="soft hidden" id="noMsg">That's okay, Aarchisha. I just wanted you to know how I feel. No pressure, and I'll respect whatever you decide. ❤️</p>
+</section>
+
+<!-- 5. YES -->
+<div id="yes" class="overlay">
+  <h2 class="script l1">WAIT... DID YOU JUST SAY YES?! ❤️</h2>
+  <h3 class="l2">YOU JUST MADE ME THE HAPPIEST PERSON ALIVE!</h3>
+  <p class="l3">Here's to us and all the beautiful memories waiting to happen.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
